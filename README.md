@@ -82,7 +82,7 @@ This project applies dimensionality reduction and classification techniques to t
 
 ```bash
 
-jupyter notebook PCA\_Softmax.ipynb
+jupyter notebook pca_softmax_housing_analysis.ipynb
 
 ## Author
 Nirmal K C
